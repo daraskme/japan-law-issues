@@ -76,7 +76,7 @@
 - [ ] 大出内閣法制局長官（平成7年） — [1995-10-11 大出峻郎 発言番号143](https://kokkai.ndl.go.jp/txt/113405261X00219951011/143) で「それ自体として裁判規範として考えられているものではない」
 - [ ] 前文は条文解釈の基準 — [1995-10-11 大出峻郎 発言番号143](https://kokkai.ndl.go.jp/txt/113405261X00219951011/143) で「解釈基準」
 
-### 学説
+### 国会での発言（政府以外）
 
 - [ ] 棟居快行（平成16年） — [2004-04-21 棟居快行 発言番号33](https://kokkai.ndl.go.jp/txt/115914184X00620040421/33) で「直接に効力を有する裁判規範ではない」
 - [ ] 前文は解釈の指針 — [2004-04-21 棟居快行 発言番号33](https://kokkai.ndl.go.jp/txt/115914184X00620040421/33) で「解釈の指針」
@@ -88,6 +88,32 @@
 - [ ] 結社の自由と前文 — [フランス 71-44 DC](https://www.conseil-constitutionnel.fr/decision/1971/7144DC.htm)（自動の確認なし） で「principes fondamentaux reconnus」
 - [ ] 前文の法的内容 — [ドイツ BVerfGE 36, 1](https://www.servat.unibe.ch/dfr/bv036001.html)（自動の確認なし） で「rechtlichen Gehalt」
 - [ ] 前文からの国の義務と却下 — [韓国 2004헌마859](https://www.law.go.kr/헌재결정례/(2004헌마859))（自動の確認なし） で「법통」
+- [ ] 違憲とされた規定の内容 — [フランス 71-44 DC 理由第3項](https://www.conseil-constitutionnel.fr/decision/1971/7144DC.htm)（自動の確認なし） で「contrôle préalable par l'autorité judiciaire」
+
+### 平成17年大法廷判決
+
+最大判平成17年9月14日（在外選挙権）。事件番号・日付・判例集は[裁判例結果詳細](https://www.courts.go.jp/hanrei/52338/detail2/index.html)で確認する。
+
+- [ ] 前文と1条で国民主権 — [4頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-52338.pdf#page=4) で「前文及び１条において，主権が国民に存することを宣言し」
+- [ ] 反対意見も前文から — [14頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-52338.pdf#page=14) で「その前文において」
+
+### 平成8年大法廷判決
+
+最大判平成8年8月28日（沖縄代理署名訴訟）。事件番号・日付・判例集は[裁判例結果詳細](https://www.courts.go.jp/hanrei/52606/detail2/index.html)で確認する。
+
+- [ ] 上告理由の平和的生存権 — [7頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-52606.pdf#page=7) で「憲法前文、九条、一三条に基づき保障された平和的生存権」
+
+### 仙台高判令和5年
+
+仙台高判令和5年12月5日（平和安全法制）。事件番号・日付・判例集は[裁判例結果詳細](https://www.courts.go.jp/hanrei/92596/detail4/index.html)で確認する。
+
+- [ ] 判断の冒頭で前文を引く — [10頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-92596.pdf#page=10) で「前文第２段」
+
+### 名古屋高判令和8年
+
+名古屋高判令和8年8月5日（平和安全法制）。事件番号・日付・判例集は[裁判例結果詳細](https://www.courts.go.jp/hanrei/97481/detail4/index.html)で確認する。
+
+- [ ] 平和的生存権の抽象度 — [8頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-97481.pdf#page=8) で「その抽象度が高く」
 
 ## 生存権の法的性格
 
@@ -141,7 +167,7 @@
 - [ ] 津野内閣法制局長官（平成12年） — [2000-03-02 津野修 発言番号83](https://kokkai.ndl.go.jp/txt/114715261X00320000302/83) で「最終的な有権解釈」
 - [ ] 渡辺年金局長（平成16年） — [2004-11-19 渡辺芳樹 発言番号19](https://kokkai.ndl.go.jp/txt/116104260X00920041119/19) で「特定の学説を採用して施策を進めているというものではございません」
 
-### 学説
+### 国会での発言（政府以外）
 
 - [ ] 中村睦男（平成15年） — [2003-07-10 中村睦男 発言番号2](https://kokkai.ndl.go.jp/txt/115604186X00520030710/2) で「プログラム規定説」
 - [ ] 具体的権利説は少数説 — [2003-07-10 中村睦男 発言番号2](https://kokkai.ndl.go.jp/txt/115604186X00520030710/2) で「少数説にとどまって」
@@ -153,6 +179,19 @@
 - [ ] 行為規範と統制規範 — [韓国 94헌마33](https://www.law.go.kr/헌재결정례/(94헌마33))（自動の確認なし） で「통제규범」
 - [ ] 合理性の審査 — [南アフリカ Grootboom](https://www.saflii.org/za/cases/ZACC/2000/19.html)（自動の確認なし） で「reasonable」
 - [ ] 合理的根拠の審査 — [アメリカ Dandridge](https://www.law.cornell.edu/supremecourt/text/397/471)（自動の確認なし） で「second-guess」
+- [ ] 本件では情報が不十分という留保 — [南アフリカ Grootboom 第33段落](https://www.saflii.org/za/cases/ZACC/2000/19.html)（自動の確認なし） で「we do not have sufficient information」
+
+### 生活保護基準の改定
+
+最三小判平成24年2月28日（老齢加算）。事件番号・日付・判例集は[裁判例結果詳細](https://www.courts.go.jp/hanrei/82037/detail2/index.html)で確認する。
+
+- [ ] 平成24年2月28日（裁判要旨） — [裁判例結果詳細](https://www.courts.go.jp/hanrei/82037/detail2/index.html) で「生活保護法３条又は８条２項の規定に違反しない」
+- [ ] 平成24年4月2日（裁判要旨） — [裁判例結果詳細](https://www.courts.go.jp/hanrei/82172/detail2/index.html) で「原審の判断には，違法がある」
+- [ ] 令和7年 改定の内容 — [裁判例結果詳細](https://www.courts.go.jp/hanrei/94225/detail2/index.html) で「物価変動率のみを直接の指標として」
+- [ ] 令和7年 生活保護法違反 — [裁判例結果詳細](https://www.courts.go.jp/hanrei/94225/detail2/index.html) で「生活保護法３条、８条２項に違反して違法である」
+- [ ] 令和7年 国賠法上の違法は否定 — [裁判例結果詳細](https://www.courts.go.jp/hanrei/94225/detail2/index.html) で「国家賠償法１条１項にいう違法があったということはできない」
+- [ ] 個別意見 — [裁判例結果詳細](https://www.courts.go.jp/hanrei/94225/detail2/index.html) で「１につき補足意見、１、２につき反対意見」
+- [ ] 同日の判決 — [裁判例結果詳細](https://www.courts.go.jp/hanrei/94226/detail2/index.html) で「令和6(行ヒ)170」
 
 ## 9条と自衛隊について裁判所が判断した範囲
 
@@ -226,9 +265,11 @@
 - [ ] 横畠内閣法制局長官（平成27年） — [2015-06-10 横畠裕介 発言番号55](https://kokkai.ndl.go.jp/txt/118903929X00820150610/55) で「伝統的に多かったというのは、これは紛れもない事実」
 - [ ] 昭和47年見解と砂川判決 — [2015-06-10 横畠裕介 発言番号55](https://kokkai.ndl.go.jp/txt/118903929X00820150610/55) で「砂川判決で示されているとおり」
 - [ ] 大森内閣法制局長官（平成9年） — [1997-02-13 大森政輔 発言番号110](https://kokkai.ndl.go.jp/txt/114005261X01219970213/110) で「一体となるような行動」
+- [ ] 始関法務省審議官（平成20年） — [2008-04-25 始関正光 発言番号25](https://kokkai.ndl.go.jp/txt/116903815X00620080425/25) で「いわゆる傍論と言われるもの」
+- [ ] 名古屋高判の違憲判断の部分は傍論 — [答弁書 内閣参質169第141号](https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/169/touh/t169141.htm)（自動の確認なし） で「結論を導くのに必要のない傍論」
 - [ ] 安倍内閣総理大臣（平成27年） — [2015-07-27 安倍晋三 発言番号14](https://kokkai.ndl.go.jp/txt/118915254X03420150727/14) で「個別的自衛権、集団的自衛権の区別を付けずに」
 
-### 研究者などの発言
+### 国会での発言（政府以外）
 
 - [ ] 増田稔（平成13年） — [2001-11-21 増田稔 発言番号40](https://kokkai.ndl.go.jp/txt/115314184X00320011121/40) で「この二件のみ」
 - [ ] 増田稔（平成13年） — [2001-11-21 増田稔 発言番号58](https://kokkai.ndl.go.jp/txt/115314184X00320011121/58) で「苫米地事件の場合とはまた違った判断基準」
@@ -243,6 +284,40 @@
 - [ ] 高度の政治的決断と却下 — [韓国 2003헌마814](https://www.law.go.kr/헌재결정례/(2003헌마814))（自動の確認なし） で「각하」
 - [ ] 常設の軍隊の禁止 — [コスタリカ憲法12条](https://www.tse.go.cr/pdf/normativa/constitucion.pdf)（自動の確認なし） で「Se proscribe el Ejército」
 - [ ] 戦争の否認 — [イタリア憲法11条](https://www.governo.it/it/costituzione-italiana/principi-fondamentali/2839)（自動の確認なし） で「ripudia la guerra」
+
+### 令和元年判決
+
+最一小判令和元年7月22日。事件番号・日付・判例集は[裁判例結果詳細](https://www.courts.go.jp/hanrei/88816/detail2/index.html)で確認する。
+
+- [ ] 令和元年7月22日（裁判要旨） — [裁判例結果詳細](https://www.courts.go.jp/hanrei/88816/detail2/index.html) で「蓋然性があること」を満たさない場合には，不適法」
+- [ ] 破棄差戻し — [裁判例結果詳細](https://www.courts.go.jp/hanrei/88816/detail2/index.html) で「破棄差戻」
+
+### 平成8年大法廷判決
+
+最大判平成8年8月28日（沖縄代理署名訴訟）。事件番号・日付・判例集は[裁判例結果詳細](https://www.courts.go.jp/hanrei/52606/detail2/index.html)で確認する。
+
+- [ ] 条約を合憲として審査（砂川判決を参照） — [7頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-52606.pdf#page=7) で「違憲無効であることが一見極めて明白でない以上」
+- [ ] 駐留軍用地特措法は違憲でない — [8頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-52606.pdf#page=8) で「憲法前文、九条、一三条、二九条三項に違反するものということはできない」
+
+### 仙台高判令和5年
+
+仙台高判令和5年12月5日（平和安全法制）。事件番号・日付・判例集は[裁判例結果詳細](https://www.courts.go.jp/hanrei/92596/detail4/index.html)で確認する。
+
+- [ ] 危険性の高まりは一般的抽象的な可能性 — [19頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-92596.pdf#page=19) で「一般的抽象的な可能性として否定できない」
+- [ ] 違憲性が明白なら違法になり得る — [20頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-92596.pdf#page=20) で「違法な権利利益の侵害になり得ると解する」
+- [ ] 明白に違反するとまではいえない — [24頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-92596.pdf#page=24) で「明白に違反するとまではいえないというべきである」
+- [ ] 限界を超えると解する余地 — [21頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-92596.pdf#page=21) で「限界を超えると解する余地もある」
+- [ ] 仮定の条件 — [22頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-92596.pdf#page=22) で「仮にそれが憲法解釈において許される範囲であるとすれば」
+- [ ] 国会答弁が守られることが前提 — [23頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-92596.pdf#page=23) で「前提とすれば」
+- [ ] 危険性の高まり（限定なし） — [19頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-92596.pdf#page=19) で「テロの対象とされたりする危険性が高まることは否定できない」
+- [ ] 憲法改正決定権・国民投票権 — [24頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-92596.pdf#page=24) で「主張自体において理由がない」
+
+### 名古屋高判令和8年
+
+名古屋高判令和8年8月5日（平和安全法制）。事件番号・日付・判例集は[裁判例結果詳細](https://www.courts.go.jp/hanrei/97481/detail4/index.html)で確認する。
+
+- [ ] 平和的生存権の抽象度 — [8頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-97481.pdf#page=8) で「社会的な共通認識が形成されるに至っているとは認められない」
+- [ ] 侵害を問わない憲法判断は付随的審査制に反する — [10頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-97481.pdf#page=10) で「付随的違憲審査制を採用していることに反する」
 
 ## 94条2項の類推適用
 
@@ -270,16 +345,26 @@
 
 最一小判平成18年2月23日。事件番号・日付・判例集は[裁判例結果詳細](https://www.courts.go.jp/hanrei/52380/detail2/index.html)で確認する。
 
+- [ ] 売買契約書への署名押印（事案） — [2頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-52380.pdf#page=2) で「売却する意思がないのに甲から言われるままに署名押印」
 - [ ] 所有者の不注意 — [3頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-52380.pdf#page=3) で「余りにも不注意な行為」
 - [ ] 帰責性の程度 — [3頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-52380.pdf#page=3) で「あえて放置した場合と同視し得るほど重い」
 - [ ] 94条2項・110条の類推適用 — [3頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-52380.pdf#page=3) で「９４条２項，１１０条の類推適用」
 - [ ] 個別意見なし — [3頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-52380.pdf#page=3) で「裁判官全員一致」
 
+### 第三者の無過失
+
+最一小判昭和43年10月17日。事件番号・日付・判例集は[裁判例結果詳細](https://www.courts.go.jp/hanrei/54020/detail2/index.html)で確認する。
+
+- [ ] 昭和43年10月17日判決（裁判要旨） — [裁判例結果詳細](https://www.courts.go.jp/hanrei/54020/detail2/index.html) で「善意無過失の第三者に対抗することができない」
+- [ ] 参照法条に110条 — [裁判例結果詳細](https://www.courts.go.jp/hanrei/54020/detail2/index.html) で「民法110条」
+- [ ] 昭和45年11月19日判決（裁判要旨） — [裁判例結果詳細](https://www.courts.go.jp/hanrei/53178/detail2/index.html) で「善意無過失であるかぎり」
+- [ ] 平成15年6月13日判決（判示事項） — [裁判例結果詳細](https://www.courts.go.jp/hanrei/62528/detail2/index.html) で「原審の判断に違法があるとされた事例」
+
 ### 政府見解
 
 - [ ] 藤井民事局長（昭和63年） — [1988-04-22 藤井正雄 発言番号111](https://kokkai.ndl.go.jp/txt/111205206X01119880422/111) で「九十四条二項の類推適用という判例理論」
 
-### 研究者などの発言
+### 国会での発言（政府以外）
 
 - [ ] 川井健（昭和63年） — [1988-05-17 川井健 発言番号38](https://kokkai.ndl.go.jp/txt/111215206X00619880517/38) で「学界でも見解が分かれて」
 - [ ] 判例の積み重ね — [1988-05-17 川井健 発言番号38](https://kokkai.ndl.go.jp/txt/111215206X00619880517/38) で「九十四条二項の類推適用などの判例も積み重ね」
@@ -313,6 +398,14 @@
 - [ ] 要件の充足の認識は不要 — [7頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-52426.pdf#page=7) で「すべて具体的に認識していなくても」
 - [ ] 破棄差戻し — [7頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-52426.pdf#page=7) で「更に審理を尽くさせるため」
 
+### 関連する判決
+
+最三小判平成8年10月29日。事件番号・日付・判例集は[裁判例結果詳細](https://www.courts.go.jp/hanrei/52520/detail2/index.html)で確認する。
+
+- [ ] 平成8年10月29日判決（裁判要旨） — [裁判例結果詳細](https://www.courts.go.jp/hanrei/52520/detail2/index.html) で「丁自身が背信的悪意者と評価されるのでない限り」
+- [ ] 平成10年2月13日判決（裁判要旨） — [裁判例結果詳細](https://www.courts.go.jp/hanrei/52815/detail2/index.html) で「認識することが可能であったとき」
+- [ ] 設定を知らなくても第三者に当たらない — [裁判例結果詳細](https://www.courts.go.jp/hanrei/52815/detail2/index.html) で「知らなかったとしても」
+
 ### 外国の制度
 
 - [ ] 先に公示した善意の取得者 — [フランス民法典1198条（英訳）](https://www.justice.gouv.fr/sites/default/files/migrations/textes/art_pix/Translationrevised2018final.pdf)（自動の確認なし） で「good faith」
@@ -340,10 +433,15 @@
 
 最大決平成25年9月4日。事件番号・日付・判例集は[裁判例結果詳細](https://www.courts.go.jp/hanrei/83520/detail2/index.html)で確認する。
 
+- [ ] 事件番号の併記 — [1頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-83520.pdf#page=1) で「第９８５号」
+- [ ] ドイツ1998年法・フランス2001年法 — [5頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-83520.pdf#page=5) で「非嫡出子の相続法上の平等化に関する法律」
+- [ ] 「辛うじて」維持 — [9頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-83520.pdf#page=9) で「辛うじて」
+- [ ] 事情の総合的考察 — [10頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-83520.pdf#page=10) で「総合的に考察」
 - [ ] 子を個人として尊重 — [11頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-83520.pdf#page=11) で「子を個人として尊重」
 - [ ] 合理的な根拠は失われていた — [11頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-83520.pdf#page=11) で「合理的な根拠は失われていた」
 - [ ] 平成7年決定を変更しない — [11頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-83520.pdf#page=11) で「判断を変更するものではない」
 - [ ] 確定した法律関係には及ばない — [12頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-83520.pdf#page=12) で「確定的なものとなった」
+- [ ] 可分債権・可分債務 — [12頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-83520.pdf#page=12) で「可分債権」
 - [ ] 全員一致 — [13頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-83520.pdf#page=13) で「裁判官全員一致」
 - [ ] 補足意見3人 — [13頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-83520.pdf#page=13) で「同岡部喜代子の各補足意見」
 
@@ -358,6 +456,12 @@
 - [ ] 14条と8条の違反 — [欧州人権裁判所 Brauer](https://hudoc.echr.coe.int/app/conversion/docx/html/body?library=ECHR&id=001-92752)（自動の確認なし） で「Article 14」
 - [ ] フランスの2001年の法律 — [閣僚委員会決議 ResDH(2005)25](https://hudoc.echr.coe.int/app/conversion/docx/html/body?library=ECHR&id=001-68980)（自動の確認なし） で「2001-1135」
 - [ ] 均等の相続分 — [韓国民法1009条](https://www.law.go.kr/법령/민법/제1009조)（自動の確認なし） で「법정상속분」
+
+### その後の最高裁判決
+
+最一小判平成25年9月26日。事件番号・日付・判例集は[裁判例結果詳細](https://www.courts.go.jp/hanrei/83587/detail2/index.html)で確認する。
+
+- [ ] 平成25年9月26日（裁判要旨） — [裁判例結果詳細](https://www.courts.go.jp/hanrei/83587/detail2/index.html) で「憲法１４条１項に違反しない」
 
 ## わいせつ物頒布等罪（刑法175条）とモザイク処理
 
@@ -380,6 +484,14 @@
 
 - [ ] 反対意見5人 — [8頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-50747.pdf#page=8) で「同大隅健一郎の反対意見があるほか」
 
+### 修正のある写真誌
+
+最三小判昭和58年3月8日（昭和54年（あ）第1358号）。事件番号・日付・判例集は[裁判例結果詳細](https://www.courts.go.jp/hanrei/50207/detail2/index.html)で確認する。
+
+- [ ] 昭和58年3月8日判決（裁判要旨二） — [裁判例結果詳細](https://www.courts.go.jp/hanrei/50207/detail2/index.html) で「黒く塗りつぶして修正してあるが」
+- [ ] 修正が不十分 — [裁判例結果詳細](https://www.courts.go.jp/hanrei/50207/detail2/index.html) で「修正の範囲が狭く」
+- [ ] 同日の判決（判示事項） — [裁判例結果詳細](https://www.courts.go.jp/hanrei/58249/detail2/index.html) で「憲法一九条、二一条、三一条に違反しない」
+
 ### メイプルソープ写真集事件
 
 最判平成20年2月19日（メイプルソープ写真集事件）。事件番号・日付・判例集は[裁判例結果詳細](https://www.courts.go.jp/hanrei/35764/detail2/index.html)で確認する。
@@ -392,9 +504,12 @@
 
 - [ ] 警察庁（平成7年） — [1995-02-21 中田恒夫 発言番号59](https://kokkai.ndl.go.jp/txt/113205266X00219950221/59) で「検挙基準を示すというようなことはやっておりません」
 - [ ] 刑事局長（平成23年） — [2011-06-09 西川克行 発言番号52](https://kokkai.ndl.go.jp/txt/117715206X01520110609/52) で「電磁的記録、これもわいせつ物の中に明記」
-- [ ] 発議者（平成26年） — [2014-06-17 西田譲 発言番号64](https://kokkai.ndl.go.jp/txt/118615206X02420140617/64) で「モザイクのきめの細かさや粗さ」
 
-### 国会での発言
+### モザイク処理の位置づけ
+
+- [ ] 発議者の議員（平成26年。政府の答弁ではない） — [2014-06-17 西田譲 発言番号64](https://kokkai.ndl.go.jp/txt/118615206X02420140617/64) で「モザイクのきめの細かさや粗さ」
+
+### 国会での発言（政府以外）
 
 - [ ] 堀昌雄議員（昭和55年） — [1980-02-20 堀昌雄 発言番号36](https://kokkai.ndl.go.jp/txt/109104629X00819800220/36) で「これほど消す必要があるのか」
 
@@ -413,3 +528,22 @@
 - [ ] 三つの基準 — [アメリカ Miller 判決](https://www.law.cornell.edu/supremecourt/text/413/15)（自動の確認なし） で「prurient interest」
 - [ ] 18歳未満への提供など — [ドイツ刑法典184条](https://www.gesetze-im-internet.de/stgb/__184.html)（自動の確認なし） で「achtzehn Jahren」
 - [ ] わいせつの定義 — [イギリス わいせつ出版物法1条](https://www.legislation.gov.uk/ukpga/Eliz2/7-8/66/section/1)（自動の確認なし） で「deprave and corrupt」
+- [ ] 隔離措置がなかったことの立証がない（理由四） — [台湾高等法院114年度上易字第2352号](https://judgment.judicial.gov.tw/FJUD/printData.aspx?id=TPHM%2C114%2C%E4%B8%8A%E6%98%93%2C2352%2C20260326%2C1)（自動の確認なし） で「並未舉證證明」
+
+### モザイク処理の位置づけ
+
+- [ ] 4.1〜4.3 の処理の定め — [EJCS 成人用映像ソフト審査基準](https://www.ej-cs.org/contents04-01.html)（自動の確認なし） で「技術的な隠蔽処理」
+
+### 平成23年改正後の判決
+
+最三小決平成26年11月25日。事件番号・日付・判例集は[裁判例結果詳細](https://www.courts.go.jp/hanrei/84650/detail2/index.html)で確認する。
+
+- [ ] 「頒布」の意味（平成26年） — [裁判例結果詳細](https://www.courts.go.jp/hanrei/84650/detail2/index.html) で「存在するに至らしめることをいう」
+- [ ] 視覚化したものだけで判断（令和2年） — [裁判例結果詳細](https://www.courts.go.jp/hanrei/89579/detail2/index.html) で「同記録を視覚化したもののみを見て」
+- [ ] 違法性阻却の否定（令和2年） — [裁判例結果詳細](https://www.courts.go.jp/hanrei/89579/detail2/index.html) で「正当行為として違法性が阻却されるものではない」
+
+### 先行する事件
+
+最三小判平成11年2月23日。事件番号・日付・判例集は[裁判例結果詳細](https://www.courts.go.jp/hanrei/62810/detail2/index.html)で確認する。
+
+- [ ] 平成11年2月23日（裁判要旨） — [裁判例結果詳細](https://www.courts.go.jp/hanrei/62810/detail2/index.html) で「性器そのものを強調し性器の描写に重きが置かれている」
