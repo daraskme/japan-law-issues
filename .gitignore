@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.DS_Store
+.build-*/
+node_modules/
+site/dist/
+site/dist-test/
+site/.astro/
+# 条文と論点から毎回作り直すもの
+site/src/content/docs/
+site/src/generated/
+# 手元のプレビュー設定
+.claude/

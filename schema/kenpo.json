@@ -1,0 +1,179 @@
+{
+  "$comment": "日本国憲法の生成ページ用 front matter スキーマ。番号の書式・部の種類は憲法だけの制約で、他の法律には別のスキーマを用意する（PLAN.md §3 原則4）。",
+  "common": {
+    "type": "object",
+    "required": [
+      "ref",
+      "law_id",
+      "law_revision_id",
+      "title",
+      "source_url",
+      "as_of",
+      "fetched_at",
+      "processing",
+      "generator"
+    ],
+    "properties": {
+      "law_id": {
+        "type": "string",
+        "const": "321CONSTITUTION"
+      },
+      "law_revision_id": {
+        "type": "string",
+        "pattern": "^321CONSTITUTION_[0-9]{8}_[0-9A-Z]{15}$"
+      },
+      "source_url": {
+        "type": "string",
+        "const": "https://laws.e-gov.go.jp/law/321CONSTITUTION"
+      },
+      "as_of": {
+        "type": "string",
+        "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+      },
+      "fetched_at": {
+        "type": "string",
+        "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}\\+09:00$"
+      },
+      "processing": {
+        "type": "string",
+        "const": "e-Gov 法令検索のデータを加工して作成"
+      },
+      "generator": {
+        "type": "string",
+        "pattern": "^scripts/build\\.py [0-9]+\\.[0-9]+\\.[0-9]+$"
+      }
+    }
+  },
+  "index": {
+    "type": "object",
+    "required": [
+      "part",
+      "law_num",
+      "promulgated"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "ref": {
+        "type": "string",
+        "const": "kenpo"
+      },
+      "title": {
+        "type": "string",
+        "const": "日本国憲法"
+      },
+      "part": {
+        "type": "string",
+        "const": "index"
+      },
+      "law_num": {
+        "type": "string",
+        "const": "昭和二十一年憲法"
+      },
+      "promulgated": {
+        "type": "string",
+        "pattern": "^(明治|大正|昭和|平成|令和)[0-9]+年[0-9]+月[0-9]+日$"
+      }
+    }
+  },
+  "preamble": {
+    "type": "object",
+    "required": [
+      "part",
+      "order",
+      "paragraphs",
+      "paragraph_numbers",
+      "search_aliases"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "ref": {
+        "type": "string",
+        "const": "kenpo/preamble"
+      },
+      "title": {
+        "type": "string",
+        "const": "日本国憲法 前文"
+      },
+      "part": {
+        "type": "string",
+        "const": "preamble"
+      },
+      "order": {
+        "type": "integer",
+        "const": 1
+      },
+      "paragraphs": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "paragraph_numbers": {
+        "type": "string",
+        "const": "none"
+      },
+      "search_aliases": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "article": {
+    "type": "object",
+    "required": [
+      "part",
+      "num",
+      "chapter",
+      "order",
+      "paragraphs",
+      "paragraph_numbers",
+      "search_aliases"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "ref": {
+        "type": "string",
+        "pattern": "^kenpo/main/[1-9][0-9]{0,2}$"
+      },
+      "title": {
+        "type": "string",
+        "pattern": "^日本国憲法 第[一二三四五六七八九十百]+条$"
+      },
+      "part": {
+        "type": "string",
+        "const": "main"
+      },
+      "num": {
+        "type": "string",
+        "pattern": "^[1-9][0-9]{0,2}$"
+      },
+      "chapter": {
+        "type": "string",
+        "pattern": "^第[一二三四五六七八九十]+章　.+$"
+      },
+      "order": {
+        "type": "integer",
+        "minimum": 2
+      },
+      "paragraphs": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "paragraph_numbers": {
+        "type": "string",
+        "enum": [
+          "none",
+          "editorial"
+        ]
+      },
+      "search_aliases": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

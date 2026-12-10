@@ -1,0 +1,19 @@
+{
+  "name": "kenpo-site",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "content": "node scripts/content.mjs",
+    "dev": "node scripts/content.mjs && astro dev",
+    "build": "node scripts/content.mjs && astro build",
+    "preview": "astro preview",
+    "test": "node scripts/test.mjs"
+  },
+  "dependencies": {
+    "@astrojs/starlight": "^0.43.2",
+    "astro": "^7.3.6",
+    "sharp": "^0.35.3",
+    "yaml": "^2.6.0"
+  }
+}

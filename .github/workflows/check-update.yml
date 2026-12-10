@@ -1,0 +1,53 @@
+name: 月次照合
+
+# e-Gov の現在の版を引き直し、data/kenpo/manifest.json と比べる。
+# 差異があれば Issue を立てる。データの更新と PR は人が行う。
+# 公開リポジトリの定期実行は、60日間リポジトリに活動がないと止まる。
+# 止まっていないかは、このワークフローの実行履歴で確かめる。
+
+on:
+  schedule:
+    - cron: "0 1 1 * *" # 毎月1日 10:00（日本時間）
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: e-Gov と照合
+        id: check
+        run: |
+          set +e
+          python3 scripts/fetch.py --check > result.txt 2>&1
+          code=$?
+          cat result.txt
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          # 0=差異なし、3=差異あり。それ以外（取得失敗など）は照合成功に数えず、失敗として残す
+          if [ "$code" != "0" ] && [ "$code" != "3" ]; then exit 1; fi
+      - name: 差異があれば Issue を立てる
+        if: steps.check.outputs.code == '3'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title="e-Gov の憲法データに差異があります"
+          open=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "in:title \"$title\"" --json number --jq 'length')
+          if [ "$open" = "0" ]; then
+            {
+              echo "月次照合で、保存している版と e-Gov の現在の版に差異が見つかりました。"
+              echo
+              echo '```'
+              cat result.txt
+              echo '```'
+              echo
+              echo "対応: \`python3 scripts/fetch.py\` で取得し直し、\`build.py\` と \`verify.py\` を実行して、差分を確認したうえで PR を作ってください。"
+            } > body.md
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --body-file body.md
+          fi

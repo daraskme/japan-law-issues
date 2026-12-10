@@ -1,0 +1,61 @@
+name: 公開
+
+# main に入った内容を GitHub Pages に公開する。
+# 使う前に、リポジトリの Settings > Pages で Source を「GitHub Actions」にする。
+# 検査（条文・サイト）に通らなければ公開しない。
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+      - name: 条文の検査
+        run: python3 scripts/verify.py
+      - name: 依存を入れる
+        working-directory: site
+        run: npm ci
+      - name: サイトの検査
+        working-directory: site
+        run: npm test
+      - name: 本番用にビルド
+        working-directory: site
+        env:
+          SITE_URL: https://${{ github.repository_owner }}.github.io
+          SITE_BASE: /${{ github.event.repository.name }}/
+        run: npm run build
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

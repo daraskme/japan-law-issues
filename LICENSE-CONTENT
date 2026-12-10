@@ -1,0 +1,15 @@
+このリポジトリの内容に適用される権利とライセンス
+
+1. data/ と laws/
+   日本国憲法の条文は、著作権法13条により著作権の目的となりません。
+   このリポジトリは、これらのディレクトリの内容に権利を主張しません。
+   出典: e-Gov 法令検索（https://laws.e-gov.go.jp/）。e-Gov 法令検索のデータを加工して作成。
+
+2. ronten/
+   論点本文は、クリエイティブ・コモンズ 表示 4.0 国際（CC BY 4.0）で利用できます。
+   https://creativecommons.org/licenses/by/4.0/legalcode.ja
+   クレジットの表示例: 「日本国憲法の条文と論点」（https://github.com/daraskme/japan-law-issues）
+   第三者の著作物からの引用部分は、ここで定めるライセンスの対象外です。
+
+3. scripts/、schema/、tests/、site/
+   LICENSE（MIT License）を参照してください。

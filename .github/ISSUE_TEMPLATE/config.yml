@@ -1,0 +1,6 @@
+blank_issues_enabled: false
+# 非公開の連絡先が決まったら、下のコメントを外して url を入れる。
+# contact_links:
+#   - name: 削除依頼・個人情報を含む報告
+#     url: （未定）
+#     about: 個人情報を含む内容は Issue に書かず、こちらに送ってください。

@@ -1,0 +1,13 @@
+{
+  "law": "kenpo",
+  "law_id": "321CONSTITUTION",
+  "law_revision_id": "321CONSTITUTION_19470503_000000000000000",
+  "as_of": "2026-12-09",
+  "fetched_at": "2026-12-09T18:40:28+09:00",
+  "resolve_request_url": "https://laws.e-gov.go.jp/api/2/law_data/321CONSTITUTION?asof=2026-12-09",
+  "file_url": "https://laws.e-gov.go.jp/api/2/law_file/xml/321CONSTITUTION_19470503_000000000000000",
+  "file": "321CONSTITUTION_19470503_000000000000000.xml",
+  "bytes": 76207,
+  "sha256": "4f4715db04b513e8df46f8887236f2628602adc1b401315f40bc3292db010e07",
+  "source_url": "https://laws.e-gov.go.jp/law/321CONSTITUTION"
+}

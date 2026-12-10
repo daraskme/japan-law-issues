@@ -1,0 +1,75 @@
+/* 条文 */
+.provision {
+	font-size: 1.0625rem;
+	line-height: 2;
+}
+.provision p {
+	margin-block: 0.9em;
+}
+/* 項・号へのリンク先が固定ヘッダーに隠れないようにする */
+.provision a[id] {
+	scroll-margin-top: 5.5rem;
+}
+/* 閲覧の便宜で付した項番号（原文にはない） */
+.provision .pnum {
+	color: var(--sl-color-gray-3);
+	font-weight: 600;
+}
+/* 号 */
+.provision p:has(> .item-title) {
+	margin-block: 0.3em;
+	padding-inline-start: 2.5em;
+	text-indent: -1.5em;
+}
+.provision .item-title {
+	font-weight: 600;
+}
+
+/* 検索用の別表記（属性だけを索引に入れる。画面には出さない） */
+.search-aliases {
+	display: none;
+}
+
+/* 出典と免責 */
+.provenance {
+	margin-block-start: 3rem;
+	padding-block-start: 1rem;
+	border-block-start: 1px solid var(--sl-color-gray-5);
+	color: var(--sl-color-gray-3);
+	font-size: var(--sl-text-sm);
+}
+.provenance p {
+	margin-block: 0.4em;
+}
+
+/* 論点の状態 */
+.ronten-meta {
+	padding: 0.75rem 1rem;
+	border: 1px solid var(--sl-color-gray-5);
+	border-inline-start: 4px solid var(--sl-color-accent);
+	background: var(--sl-color-gray-6);
+	font-size: var(--sl-text-sm);
+}
+.ronten-meta p {
+	margin-block: 0.25em;
+}
+.ronten-meta .stale-notice {
+	color: var(--sl-color-orange);
+}
+
+/* 目次: 条の一覧を詰めて並べる */
+.toc-list ul {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(7em, 1fr));
+	gap: 0.15rem 1rem;
+	padding-inline-start: 0;
+	list-style: none;
+}
+.toc-list li {
+	margin: 0;
+}
+.toc-list h2 {
+	margin-block-start: 2rem;
+	font-size: var(--sl-text-h4);
+	scroll-margin-top: 5.5rem;
+}
