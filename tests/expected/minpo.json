@@ -1,0 +1,111 @@
+{
+  "human_verified": false,
+  "verified_by": null,
+  "verified_on": null,
+  "verified_against": null,
+  "law_revision_id": "129AC0000000089_20260624_508AC0000000045",
+  "note": "件数と本文は、変換器を使わずに e-Gov の XML を読んで書き起こしたもの（2026-12-10）。人が原資料（官報、または法令の正本）と照合したら、human_verified を true にして確認者・確認日・照合した資料を記録する。改正で版が変わったら、件数と本文を確かめ直す。",
+  "counts": {
+    "main": {
+      "article": 1173,
+      "paragraph": 1966,
+      "item": 327,
+      "subitem1": 6,
+      "column": 80,
+      "sentence": 2812,
+      "article_caption": 1090,
+      "paragraph_caption": 0,
+      "oldnum": 0,
+      "ruby_in_text": 11,
+      "ruby": 17,
+      "article_caption_ruby": 6
+    },
+    "suppl": {
+      "article": 201,
+      "paragraph": 321,
+      "item": 36,
+      "subitem1": 0,
+      "column": 54,
+      "sentence": 430,
+      "article_caption": 162,
+      "paragraph_caption": 23,
+      "oldnum": 12,
+      "ruby_in_text": 0,
+      "ruby": 0
+    }
+  },
+  "whole": {
+    "Article": 1374,
+    "Paragraph": 2287,
+    "Item": 363,
+    "Subitem1": 6,
+    "Column": 134,
+    "Sentence": 3242
+  },
+  "checks": [
+    {
+      "ref": "minpo/main/1",
+      "title": "民法 第一条（基本原則）",
+      "caption": "（基本原則）",
+      "anchor": "p1",
+      "text": "私権は、公共の福祉に適合しなければならない。"
+    },
+    {
+      "ref": "minpo/main/30",
+      "title": "民法 第三十条（失踪の宣告）",
+      "caption_ruby": [["t", "（失"], ["r", "踪", "そう"], ["t", "の宣告）"]]
+    },
+    {
+      "ref": "minpo/main/94",
+      "title": "民法 第九十四条（虚偽表示）",
+      "anchor": "p1",
+      "pnum": "",
+      "text": "相手方と通じてした虚偽の意思表示は、無効とする。"
+    },
+    {
+      "ref": "minpo/main/94",
+      "anchor": "p2",
+      "pnum": "２",
+      "text": "前項の規定による意思表示の無効は、善意の第三者に対抗することができない。"
+    },
+    {
+      "ref": "minpo/main/398-22",
+      "title": "民法 第三百九十八条の二十二（根抵当権の消滅請求）",
+      "anchor": "p1",
+      "startswith": "元本の確定後において現に存する債務の額が根抵当権の極度額を超えるときは、"
+    },
+    {
+      "ref": "minpo/main/38to84",
+      "title": "民法 第三十八条から第八十四条まで",
+      "deleted": true,
+      "covers": ["38", "39", "40", "41", "42", "43", "44", "45", "46", "47", "48", "49", "50", "51", "52", "53", "54", "55", "56", "57", "58", "59", "60", "61", "62", "63", "64", "65", "66", "67", "68", "69", "70", "71", "72", "73", "74", "75", "76", "77", "78", "79", "80", "81", "82", "83", "84"]
+    },
+    {
+      "ref": "minpo/main/208",
+      "title": "民法 第二百八条",
+      "deleted": true,
+      "anchor": "p1",
+      "text": "削除"
+    },
+    {
+      "ref": "minpo/main/465-6",
+      "anchor": "p2",
+      "pnum": "２",
+      "text": "前項の公正証書を作成するには、次に掲げる方式に従わなければならない。"
+    },
+    {
+      "ref": "minpo/main/465-6",
+      "anchor": "p2-i1-s1",
+      "columns": 2,
+      "startswith": "保証契約（ロに掲げるものを除く。）"
+    },
+    {
+      "ref": "minpo/suppl/s41-093",
+      "anchors": ["p1", "p6"]
+    },
+    {
+      "ref": "minpo/suppl/h03-079",
+      "anchors": ["a1-p1-i1to4", "a1-p1-i5"]
+    }
+  ]
+}

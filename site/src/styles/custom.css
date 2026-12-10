@@ -73,3 +73,75 @@
 	font-size: var(--sl-text-h4);
 	scroll-margin-top: 5.5rem;
 }
+
+/* 条番号から条文へ移動（public/jump.js） */
+.jump-box {
+	margin-block: 0.75rem;
+	padding: 0.5rem 0.75rem;
+	border: 1px solid var(--sl-color-accent);
+	border-radius: 0.5rem;
+	background: var(--sl-color-accent-low);
+}
+.jump-box .jump-label {
+	margin: 0 0 0.25rem;
+	font-size: var(--sl-text-xs);
+	color: var(--sl-color-gray-2);
+}
+.jump-box .jump-link {
+	display: block;
+	padding-block: 0.15rem;
+	font-weight: 600;
+}
+
+/* 民法: 見出し・項番号・号 */
+.law-body .acap {
+	margin-block: 0 0.25em;
+	color: var(--sl-color-gray-2);
+}
+.law-body .para {
+	margin-block: 0.9em;
+}
+.law-body .pcap {
+	display: block;
+	color: var(--sl-color-gray-2);
+}
+.law-body .pnum {
+	font-weight: 600;
+}
+.law-body .item {
+	margin-block: 0.3em;
+	padding-inline-start: 2.5em;
+	text-indent: -1.5em;
+}
+.law-body .sub1 {
+	margin-block: 0.2em;
+	padding-inline-start: 1.5em;
+}
+.law-body .ititle,
+.law-body .stitle {
+	font-weight: 600;
+}
+.law-body .art {
+	margin-block: 1.5em;
+}
+.law-body .atitle {
+	margin-block: 0.25em;
+	font-weight: 600;
+}
+.law-body .suppl-label {
+	font-weight: 600;
+}
+.law-body [id],
+.toc-deep [id] {
+	scroll-margin-top: 5.5rem;
+}
+.breadcrumb,
+.pending-notice {
+	font-size: var(--sl-text-sm);
+	color: var(--sl-color-gray-3);
+}
+.pending-notice {
+	padding: 0.4rem 0.75rem;
+	border-inline-start: 3px solid var(--sl-color-orange);
+	background: var(--sl-color-gray-6);
+}

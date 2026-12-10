@@ -9,5 +9,6 @@ site/.astro/
 # 条文と論点から毎回作り直すもの
 site/src/content/docs/
 site/src/generated/
+site/public/article-map.json
 # 手元のプレビュー設定
 .claude/

@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""data/kenpo の法令標準 XML から laws/kenpo の条文 Markdown を生成する。
+"""data/<法令> の法令標準 XML から laws/<法令> の条文 Markdown を生成する。
+
+憲法はこのファイルの専用の変換器で、民法などは scripts/build_law.py で生成する（PLAN.md §11）。
+
+憲法:
 
 - 1条＝1ファイル。前文は preamble.md、本則は main/art-NNN.md、目次は index.md。
 - 想定していない XML 要素や構造が出たら、黙って捨てずに失敗する。
@@ -7,8 +11,9 @@
 - 出力は入力だけで決まる（何度実行しても同じバイト列になる）。
 
 使い方:
-  python3 scripts/build.py            # laws/kenpo を作り直す
-  python3 scripts/build.py --out DIR  # 別の場所に生成する（検査用）
+  python3 scripts/build.py                         # 全法令の laws/<法令> を作り直す
+  python3 scripts/build.py --law minpo             # 民法だけ
+  python3 scripts/build.py --law kenpo --out DIR   # 別の場所に生成する（検査用）
 """
 import argparse
 import hashlib
@@ -19,6 +24,8 @@ import sys
 import tempfile
 import xml.etree.ElementTree as ET
 from pathlib import Path
+
+import build_law
 
 VERSION = "0.3.0"
 ROOT = Path(__file__).resolve().parent.parent
@@ -98,6 +105,10 @@ def render_paragraphs(paras, numbered):
 
 
 def build(out_dir):
+    return write_out(out_dir, build_kenpo_files())
+
+
+def build_kenpo_files():
     manifest = json.loads((ROOT / "data" / LAW / "manifest.json").read_text(encoding="utf-8"))
     xml_bytes = (ROOT / "data" / LAW / manifest["file"]).read_bytes()
     if hashlib.sha256(xml_bytes).hexdigest() != manifest["sha256"]:
@@ -190,7 +201,11 @@ def build(out_dir):
                                    ("law_num", law_num), ("promulgated", promulgated)] + tail)
         + "# %s\n\n%s。%s公布。\n\n%s\n\n%s\n" % (law_title, law_num, promulgated, "\n".join(toc), "\n".join(notes)))
 
-    # 書き出し（途中で失敗しても既存の出力を壊さないよう、別の場所に作ってから入れ替える）
+    return files
+
+
+def write_out(out_dir, files):
+    """途中で失敗しても既存の出力を壊さないよう、別の場所に作ってから入れ替える。"""
     out_dir = Path(out_dir)
     if out_dir.exists():
         strangers = [p for p in out_dir.rglob("*") if p.is_file() and p.suffix != ".md"]
@@ -212,16 +227,26 @@ def build(out_dir):
     return len(files)
 
 
+LAW_NAMES = ["kenpo"] + sorted(build_law.LAWS)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--out", default=str(ROOT / "laws" / LAW))
+    ap.add_argument("--law", choices=LAW_NAMES + ["all"], default="all")
+    ap.add_argument("--out", default=None, help="出力先（--law で法令を1つ指定したときだけ）")
     args = ap.parse_args()
-    try:
-        n = build(args.out)
-    except BuildError as e:
-        print("変換失敗: %s" % e, file=sys.stderr)
-        return 1
-    print("生成: %d ファイル -> %s" % (n, args.out))
+    laws = LAW_NAMES if args.law == "all" else [args.law]
+    if args.out and len(laws) != 1:
+        ap.error("--out は --law で法令を1つ指定したときだけ使える")
+    for law in laws:
+        out = args.out or str(ROOT / "laws" / law)
+        try:
+            files = build_kenpo_files() if law == "kenpo" else build_law.build_files(ROOT, law)
+            n = write_out(out, files)
+        except (BuildError, build_law.BuildError) as e:
+            print("変換失敗（%s）: %s" % (law, e), file=sys.stderr)
+            return 1
+        print("生成: %d ファイル -> %s" % (n, out))
     return 0
 
 

@@ -37,7 +37,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          title="e-Gov の憲法データに差異があります"
+          title="e-Gov の法令データに差異があります"
           open=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "in:title \"$title\"" --json number --jq 'length')
           if [ "$open" = "0" ]; then
             {

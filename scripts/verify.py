@@ -15,6 +15,8 @@
 使い方:
   python3 scripts/verify.py
   python3 scripts/verify.py --skip-regen     # build をまだ書いていないとき
+
+憲法の検査に続けて、民法など（scripts/build_law.py で生成する法令）を scripts/verify_law.py で検査する。
 """
 import argparse
 import hashlib
@@ -467,7 +469,7 @@ def main():
     if not errors and not args.skip_regen:
         with tempfile.TemporaryDirectory() as tmp:
             out = Path(tmp) / "kenpo"
-            r = subprocess.run([sys.executable, str(ROOT / "scripts" / "build.py"), "--out", str(out)],
+            r = subprocess.run([sys.executable, str(ROOT / "scripts" / "build.py"), "--law", "kenpo", "--out", str(out)],
                                stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
             if r.returncode != 0:
                 errors.append("再生成: build が失敗した\n%s" % r.stdout.decode("utf-8", "replace"))
@@ -477,6 +479,14 @@ def main():
                 for f in sorted(set(a) | set(b)):
                     if a.get(f) != b.get(f):
                         errors.append("再生成: %s が生成結果と違う（手で編集されている）" % f)
+
+    summaries = []
+    if not errors:
+        import verify_law
+        for law in sorted(verify_law.LAWS):
+            law_errors, summary = verify_law.verify(law, args.skip_regen)
+            errors += law_errors
+            summaries.append(summary)
 
     if errors:
         print("不合格: %d 件" % len(errors))
@@ -490,6 +500,8 @@ def main():
         xml_counts["main_paragraphs"], xml_counts["items"], xml_counts["sentences"], len(MUTATIONS)))
     if not expected.get("human_verified"):
         print("注意: tests/expected/kenpo.json はまだ人が原資料と照合していない（human_verified: false）。")
+    for summary in summaries:
+        print(summary)
     return 0
 
 

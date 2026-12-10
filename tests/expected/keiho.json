@@ -1,0 +1,85 @@
+{
+  "human_verified": false,
+  "verified_by": null,
+  "verified_on": null,
+  "verified_against": null,
+  "law_revision_id": "140AC0000000045_20260521_507AC0000000039",
+  "note": "件数と本文は、変換器を使わずに e-Gov の XML を読んで書き起こしたもの（2026-12-10）。人が原資料（官報、または法令の正本）と照合したら、human_verified を true にして確認者・確認日・照合した資料を記録する。改正で版が変わったら、件数と本文を確かめ直す。",
+  "counts": {
+    "main": {
+      "article": 301,
+      "paragraph": 449,
+      "item": 106,
+      "subitem1": 0,
+      "column": 0,
+      "sentence": 605,
+      "article_caption": 289,
+      "paragraph_caption": 0,
+      "oldnum": 0,
+      "ruby_in_text": 16,
+      "ruby": 21,
+      "article_caption_ruby": 4
+    },
+    "suppl": {
+      "article": 56,
+      "paragraph": 97,
+      "item": 17,
+      "subitem1": 0,
+      "column": 22,
+      "sentence": 142,
+      "article_caption": 53,
+      "paragraph_caption": 10,
+      "oldnum": 4,
+      "ruby_in_text": 3,
+      "ruby": 3
+    }
+  },
+  "whole": {
+    "Article": 357,
+    "Paragraph": 546,
+    "Item": 123,
+    "Subitem1": 0,
+    "Column": 22,
+    "Sentence": 747
+  },
+  "checks": [
+    {
+      "ref": "keiho/main/1",
+      "title": "刑法 第一条（国内犯）",
+      "anchor": "p1",
+      "text": "この法律は、日本国内において罪を犯したすべての者に適用する。"
+    },
+    {
+      "ref": "keiho/main/175",
+      "title": "刑法 第百七十五条（わいせつ物頒布等）",
+      "anchor": "p1",
+      "pnum": "",
+      "text": "わいせつな文書、図画、電磁的記録に係る記録媒体その他の物を頒布し、又は公然と陳列した者は、二年以下の拘禁刑若しくは二百五十万円以下の罰金若しくは科料に処し、又は拘禁刑及び罰金を併科する。電気通信の送信によりわいせつな電磁的記録その他の記録を頒布した者も、同様とする。"
+    },
+    {
+      "ref": "keiho/main/175",
+      "anchor": "p2",
+      "pnum": "２",
+      "text": "有償で頒布する目的で、前項の物を所持し、又は同項の電磁的記録を保管した者も、同項と同様とする。"
+    },
+    {
+      "ref": "keiho/main/19-2",
+      "title": "刑法 第十九条の二（追徴）"
+    },
+    {
+      "ref": "keiho/main/21",
+      "title": "刑法 第二十一条（未決勾留日数の本刑算入）",
+      "caption_ruby": [["t", "（未決"], ["r", "勾", "こう"], ["t", "留日数の本刑算入）"]]
+    },
+    {
+      "ref": "keiho/main/73to76",
+      "title": "刑法 第七十三条から第七十六条まで",
+      "deleted": true,
+      "covers": ["73", "74", "75", "76"]
+    },
+    {
+      "ref": "keiho/suppl/h30-072",
+      "anchors": ["a1-p1-i2to3"]
+    }
+  ]
+}

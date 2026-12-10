@@ -27,7 +27,10 @@ export default defineConfig({
 			sidebar,
 			pagefind: { ranking },
 			customCss: ['./src/styles/custom.css'],
-			head: [{ tag: 'script', attrs: { src: `${baseNoSlash}/stale.js`, defer: true } }],
+			head: [
+				{ tag: 'script', attrs: { src: `${baseNoSlash}/stale.js`, defer: true } },
+				{ tag: 'script', attrs: { src: `${baseNoSlash}/jump.js`, defer: true } },
+			],
 		}),
 	],
 });
