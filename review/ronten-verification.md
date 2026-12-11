@@ -547,3 +547,99 @@
 最三小判平成11年2月23日。事件番号・日付・判例集は[裁判例結果詳細](https://www.courts.go.jp/hanrei/62810/detail2/index.html)で確認する。
 
 - [ ] 平成11年2月23日（裁判要旨） — [裁判例結果詳細](https://www.courts.go.jp/hanrei/62810/detail2/index.html) で「性器そのものを強調し性器の描写に重きが置かれている」
+
+## 生活保護基準の改定と司法審査
+
+論点のファイル: [ronten/kenpo/25jo-seikatsuhogo-kijun-shinsa.md](../ronten/kenpo/25jo-seikatsuhogo-kijun-shinsa.md)
+
+
+### 朝日訴訟 最大判昭和42年
+
+最大判昭和42年5月24日（朝日訴訟）。事件番号・日付・判例集は[裁判例結果詳細](https://www.courts.go.jp/hanrei/54970/detail2/index.html)で確認する。
+
+- [ ] 付け加えた意見の始まり — [2頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-54970.pdf#page=2) で「なお、念のために」
+- [ ] 大臣の裁量 — [3頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-54970.pdf#page=3) で「合目的的な裁量に委されて」
+
+### 平成24年2月28日判決
+
+最三小判平成24年2月28日（老齢加算）。事件番号・日付・判例集は[裁判例結果詳細](https://www.courts.go.jp/hanrei/82037/detail2/index.html)で確認する。
+
+- [ ] 老齢加算の廃止は違法でない — [裁判例結果詳細](https://www.courts.go.jp/hanrei/82037/detail2/index.html) で「生活保護法３条又は８条２項の規定に違反しない」
+
+### 平成24年4月2日判決
+
+最二小判平成24年4月2日（老齢加算）。事件番号・日付・判例集は[裁判例結果詳細](https://www.courts.go.jp/hanrei/82172/detail2/index.html)で確認する。
+
+- [ ] 審理すべき事項 — [裁判例結果詳細](https://www.courts.go.jp/hanrei/82172/detail2/index.html) で「統計等の客観的な数値等との合理的関連性」
+
+### 令和7年6月27日判決
+
+最三小判令和7年6月27日（令和5年（行ヒ）第397号）。事件番号・日付・判例集は[裁判例結果詳細](https://www.courts.go.jp/hanrei/94225/detail2/index.html)で確認する。
+
+- [ ] デフレ調整 — [裁判例結果詳細](https://www.courts.go.jp/hanrei/94225/detail2/index.html) で「物価変動率のみを直接の指標として」
+- [ ] 生活保護法違反 — [裁判例結果詳細](https://www.courts.go.jp/hanrei/94225/detail2/index.html) で「生活保護法３条、８条２項に違反して違法である」
+- [ ] 国賠法上の違法は否定 — [裁判例結果詳細](https://www.courts.go.jp/hanrei/94225/detail2/index.html) で「国家賠償法１条１項にいう違法があったということはできない」
+- [ ] 同日の判決 — [裁判例結果詳細](https://www.courts.go.jp/hanrei/94226/detail2/index.html) で「令和6(行ヒ)170」
+
+### 判決の後の政府の対応
+
+- [ ] 厚労省の説明 — [厚生労働省 最高裁判決への対応](https://www.mhlw.go.jp/stf/newpage_68902.html)（自動の確認なし） で「過誤、欠落があった」
+
+### 政府見解
+
+- [ ] 上野厚労大臣（令和7年） — [2025-11-27 上野賢一郎 発言番号193](https://kokkai.ndl.go.jp/txt/121914260X00320251127/193) で「マイナス二・四九％が適当」
+- [ ] 鹿沼局長（令和7年） — [2025-12-02 鹿沼均 発言番号73](https://kokkai.ndl.go.jp/txt/121914260X00420251202/73) で「判決による形成力」
+- [ ] 高市首相（参・本会議） — [2025-12-03 高市早苗 発言番号42](https://kokkai.ndl.go.jp/txt/121915254X00720251203/42) で「最高裁判決の趣旨及び内容を踏まえたもの」
+- [ ] 高市首相（衆・予算委） — [2025-12-10 高市早苗 発言番号365](https://kokkai.ndl.go.jp/txt/121905261X00720251210/365) で「引下げの判断自体は、最高裁判決では違法とはされておりません」
+
+### 国会での発言（政府以外）
+
+- [ ] 白川容子議員 — [2025-11-27 白川容子 発言番号188](https://kokkai.ndl.go.jp/txt/121914260X00320251127/188) で「最高裁判決を軽んじる」
+
+## 違憲判断の時間的な効力
+
+論点のファイル: [ronten/kenpo/81jo-iken-handan-jikanteki-koryoku.md](../ronten/kenpo/81jo-iken-handan-jikanteki-koryoku.md)
+
+
+### 平成25年決定
+
+最大決平成25年9月4日。事件番号・日付・判例集は[裁判例結果詳細](https://www.courts.go.jp/hanrei/83520/detail2/index.html)で確認する。
+
+- [ ] 項目の見出し — [11頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-83520.pdf#page=11) で「先例としての事実上の拘束性について」
+- [ ] 法的安定性 — [12頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-83520.pdf#page=12) で「著しく法的安定性を害する」
+- [ ] 確定した法律関係は覆さない — [12頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-83520.pdf#page=12) で「確定的なものとなったといえる法律関係までをも現時点で覆すことは相当ではない」
+
+### 平成7年決定
+
+最大決平成7年7月5日。事件番号・日付・判例集は[裁判例結果詳細](https://www.courts.go.jp/hanrei/55859/detail2/index.html)で確認する。
+
+- [ ] 反対意見の項目 — [17頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-55859.pdf#page=17) で「違憲判断の不遡及的効力」
+
+### 平成20年判決
+
+最大判平成20年6月4日（平成18年（行ツ）第135号）。事件番号・日付・判例集は[裁判例結果詳細](https://www.courts.go.jp/hanrei/36415/detail2/index.html)で確認する。
+
+- [ ] 違憲の基準時（平成15年） — [裁判例結果詳細](https://www.courts.go.jp/hanrei/36415/detail2/index.html) で「平成１５年当時において」
+- [ ] 違憲の基準時（平成17年） — [裁判例結果詳細](https://www.courts.go.jp/hanrei/36416/detail2/index.html) で「平成１７年当時において」
+
+### 平成27年判決
+
+最大判平成27年12月16日（再婚禁止期間）。事件番号・日付・判例集は[裁判例結果詳細](https://www.courts.go.jp/hanrei/85547/detail2/index.html)で確認する。
+
+- [ ] 違憲の基準時（平成20年） — [裁判例結果詳細](https://www.courts.go.jp/hanrei/85547/detail2/index.html) で「平成２０年当時において」
+- [ ] 国賠は否定 — [裁判例結果詳細](https://www.courts.go.jp/hanrei/85547/detail2/index.html) で「国家賠償法１条１項の適用上違法の評価を受けるものではない」
+
+### 立法による経過規定
+
+- [ ] 平成15年以後の届出は遡及 — [国籍法改正 附則2〜4条](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/17020081212088.htm)（自動の確認なし） で「当該従前の届出の時にさかのぼって日本の国籍を取得する」
+- [ ] 倉吉民事局長（平成20年） — [2008-11-27 倉吉敬 発言番号217](https://kokkai.ndl.go.jp/txt/117015206X00520081127/217) で「当該従前の届出のときにさかのぼって」
+
+### 政府見解
+
+- [ ] 谷垣法務大臣（平成25年） — [2013-11-20 谷垣禎一 発言番号80](https://kokkai.ndl.go.jp/txt/118505206X00920131120/80) で「事実上の拘束力を持つ」
+
+### 外国の制度
+
+- [ ] 過去の行為を再開する義務を免れる — [Marckx §58](https://hudoc.echr.coe.int/app/conversion/docx/html/body?library=ECHR&id=001-57534)（自動の確認なし） で「dispenses the Belgian State」
+- [ ] 正当な期待は平等に劣後 — [Fabris §68](https://hudoc.echr.coe.int/app/conversion/docx/html/body?library=ECHR&id=001-116716)（自動の確認なし） で「must be subordinate to the imperative of equal treatment」
+- [ ] 確定した裁判は影響を受けない — [連邦憲法裁判所法79条](https://www.gesetze-im-internet.de/bverfgg/__79.html)（自動の確認なし） で「unberührt」
