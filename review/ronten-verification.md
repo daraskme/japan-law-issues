@@ -18,7 +18,7 @@
 5. 各ファイル冒頭のコメント「確認の記録」を、照合の結果に合わせて書き直す（未確認のまま残す点は残す）。
 6. `site/` で `npm run build` を実行すると、論点がサイトに出る。
 
-このリストの語句がその頁・発言に実際にあることは、作成時（2026-12-10）に機械的に確かめてある。憲法の論点3本と民法の論点3本を載せている。
+このリストの語句がその頁・発言に実際にあることは、作成時（2026-12-12）に機械的に確かめてある。論点11本を載せている。
 ただし「（自動の確認なし）」と書いた項目（外国の法令・判決）は、サイトの仕組み上、機械的には確かめていない。原文を開いて「」内の語句を探すこと。
 確かめたのは語句の所在だけで、論点の記述が原典の趣旨に合っているかは確かめていない。それを確かめるのが照合である。
 
@@ -643,3 +643,126 @@
 - [ ] 過去の行為を再開する義務を免れる — [Marckx §58](https://hudoc.echr.coe.int/app/conversion/docx/html/body?library=ECHR&id=001-57534)（自動の確認なし） で「dispenses the Belgian State」
 - [ ] 正当な期待は平等に劣後 — [Fabris §68](https://hudoc.echr.coe.int/app/conversion/docx/html/body?library=ECHR&id=001-116716)（自動の確認なし） で「must be subordinate to the imperative of equal treatment」
 - [ ] 確定した裁判は影響を受けない — [連邦憲法裁判所法79条](https://www.gesetze-im-internet.de/bverfgg/__79.html)（自動の確認なし） で「unberührt」
+
+## 相続と登記――対抗要件と申請義務
+
+論点のファイル: [ronten/minpo/899-2jo-sozoku-to-toki.md](../ronten/minpo/899-2jo-sozoku-to-toki.md)
+
+
+### 共同相続と登記
+
+最二小判昭和38年2月22日（共同相続と登記）。事件番号・日付・判例集は[裁判例結果詳細](https://www.courts.go.jp/hanrei/53697/detail2/index.html)で確認する。
+
+- [ ] 昭和38年 自己の持分は登記なしに対抗できる — [裁判例結果詳細](https://www.courts.go.jp/hanrei/53697/detail2/index.html) で「自己の持分を登記なくして対抗できる」
+- [ ] 昭和38年 一部抹消（更正）にとどまる — [裁判例結果詳細](https://www.courts.go.jp/hanrei/53697/detail2/index.html) で「各登記の全部抹消を求めることは許されない」
+
+### 遺産分割と登記
+
+最三小判昭和46年1月26日（遺産分割と登記）。事件番号・日付・判例集は[裁判例結果詳細](https://www.courts.go.jp/hanrei/53191/detail2/index.html)で確認する。
+
+- [ ] 昭和46年 法定相続分を超える部分 — [裁判例結果詳細](https://www.courts.go.jp/hanrei/53191/detail2/index.html) で「法定相続分をこえる権利の取得を対抗することができない」
+
+### 相続放棄と登記
+
+最二小判昭和42年1月20日（相続放棄と登記）。事件番号・日付・判例集は[裁判例結果詳細](https://www.courts.go.jp/hanrei/54027/detail2/index.html)で確認する。
+
+- [ ] 昭和42年 放棄の効力 — [裁判例結果詳細](https://www.courts.go.jp/hanrei/54027/detail2/index.html) で「登記等の有無を問わず、何人に対してもその効力を生ずべき」
+
+### 遺贈と登記
+
+最二小判昭和39年3月6日（遺贈と登記）。事件番号・日付・判例集は[裁判例結果詳細](https://www.courts.go.jp/hanrei/53059/detail2/index.html)で確認する。
+
+- [ ] 昭和39年 177条の第三者 — [裁判例結果詳細](https://www.courts.go.jp/hanrei/53059/detail2/index.html) で「民法第一七七条にいう第三者に該当する」
+
+### 「相続させる」趣旨の遺言と登記
+
+最二小判平成14年6月10日（「相続させる」趣旨の遺言と登記）。事件番号・日付・判例集は[裁判例結果詳細](https://www.courts.go.jp/hanrei/62433/detail2/index.html)で確認する。
+
+- [ ] 平成14年 登記なしに対抗できる — [裁判例結果詳細](https://www.courts.go.jp/hanrei/62433/detail2/index.html) で「登記なくして第三者に対抗することができる」
+
+### 立法による変更
+
+- [ ] 平成30年改正の施行日 — [法務省 相続法の改正](https://www.moj.go.jp/MINJI/minji07_00222.html)（自動の確認なし） で「７月１日」
+- [ ] 施行日前の相続の期限 — [法務省 相続登記の申請義務化について](https://www.moj.go.jp/MINJI/minji05_00599.html)（自動の確認なし） で「令和９年３月３１日まで」
+- [ ] 申請義務の条文 — [不動産登記法76条の2・附則](https://laws.e-gov.go.jp/law/416AC0000000123)（自動の確認なし） で「三年以内に、所有権の移転の登記を申請しなければならない」
+
+### 政府見解
+
+- [ ] 小出局長 研究会報告書の引用 — [2021-03-24 小出邦夫 発言番号198](https://kokkai.ndl.go.jp/txt/120405206X00720210324/198) で「私的自治の原則に従ってその利益を享受しようとする者が必要に応じてその登記を申請すればよい」
+- [ ] 小出局長 台帳としての役割 — [2021-03-24 小出邦夫 発言番号200](https://kokkai.ndl.go.jp/txt/120405206X00720210324/200) で「対抗要件制度のためのみに存在するものでもございません」
+- [ ] 小出局長 効力要件案 — [2021-03-24 小出邦夫 発言番号202](https://kokkai.ndl.go.jp/txt/120405206X00720210324/202) で「積極的に導入すべきとする意見はなかった」
+- [ ] 小出局長 対抗要件の見直し案 — [2021-03-24 小出邦夫 発言番号202](https://kokkai.ndl.go.jp/txt/120405206X00720210324/202) で「採用しないといったことについて、おおむね異論はなかった」
+- [ ] 上川法務大臣 — [2021-03-24 上川陽子 発言番号204](https://kokkai.ndl.go.jp/txt/120405206X00720210324/204) で「原則、違反があるとは考えておりません」
+- [ ] 小出局長 未登記の理由と義務化 — [2021-03-24 小出邦夫 発言番号208](https://kokkai.ndl.go.jp/txt/120405206X00720210324/208) で「インセンティブが働きにくい」
+
+### 国会での発言（政府以外）
+
+- [ ] 吉田参考人（平成30年） — [2018-06-13 吉田克己 発言番号6](https://kokkai.ndl.go.jp/txt/119605206X02020180613/6) で「登記なくして第三者に対抗し得るとした判例理論」
+- [ ] 吉田参考人 相続分の指定 — [2018-06-13 吉田克己 発言番号6](https://kokkai.ndl.go.jp/txt/119605206X02020180613/6) で「二重の登記を要求される」
+- [ ] 山野目参考人（令和3年） — [2021-03-19 山野目章夫 発言番号70](https://kokkai.ndl.go.jp/txt/120405206X00520210319/70) で「対抗要件のみですかというと、そうではないんじゃないでしょうか」
+- [ ] 藤野議員の質問 — [2021-03-24 藤野保史 発言番号199](https://kokkai.ndl.go.jp/txt/120405206X00720210324/199) で「八百九十九条の二とかが問題なんですから」
+
+### 外国の制度
+
+- [ ] 登記簿の外での移転と訂正の義務付け — [ドイツ GBO 82条](https://www.gesetze-im-internet.de/gbo/__82.html)（自動の確認なし） で「außerhalb des Grundbuchs」
+- [ ] 職権での訂正 — [ドイツ GBO 82a条](https://www.gesetze-im-internet.de/gbo/__82a.html)（自動の確認なし） で「von Amts wegen」
+- [ ] 2年以内の手数料免除 — [ドイツ GNotKG 別表1 14110番](https://www.gesetze-im-internet.de/gnotkg/anlage_1.html)（自動の確認なし） で「binnen zwei Jahren seit dem Erbfall」
+- [ ] 登記簿の内容を正しいものとみなす — [ドイツ民法典892条](https://www.gesetze-im-internet.de/bgb/__892.html)（自動の確認なし） で「gilt der Inhalt des Grundbuchs als richtig」
+- [ ] 登記しなければ処分できない — [韓国民法187条](https://www.law.go.kr/법령/민법/제187조)（自動の確認なし） で「등기를 하지 아니하면 이를 처분하지 못한다」
+- [ ] 登記しなければ処分できない — [台湾民法759条](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=759)（自動の確認なし） で「應經登記，始得處分其物權」
+- [ ] 6か月以内の相続登記と過料 — [台湾土地法73条](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060001&flno=73)（自動の確認なし） で「六個月內」
+- [ ] 列冊管理と公開の売却 — [台湾土地法73条の1](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060001&flno=73-1)（自動の確認なし） で「列冊管理」
+
+## インターネットとわいせつ物頒布等罪――「公然陳列」「頒布」と国内犯
+
+論点のファイル: [ronten/keiho/175jo-net-hanpu-kokunaihan.md](../ronten/keiho/175jo-net-hanpu-kokunaihan.md)
+
+
+### 平成13年決定
+
+最三小決平成13年7月16日（パソコンネットのわいせつ画像）。事件番号・日付・判例集は[裁判例結果詳細](https://www.courts.go.jp/hanrei/50011/detail2/index.html)で確認する。
+
+- [ ] ハードディスクはわいせつ物 — [1頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-50011.pdf#page=1) で「わいせつ物に当たるというべき」
+- [ ] 「公然と陳列した」の意味 — [1頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-50011.pdf#page=1) で「特段の行為を要することなく直ちに認識できる状態にするまでのことは必ずしも要しない」
+- [ ] ダウンロードと再生は簡単な操作 — [2頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-50011.pdf#page=2) で「通常必要とされる簡単な操作にすぎず」
+
+### 平成24年決定
+
+最三小決平成24年7月9日（児童ポルノの URL の掲載）。事件番号・日付・判例集は[裁判例結果詳細](https://www.courts.go.jp/hanrei/82565/detail2/index.html)で確認する。
+
+- [ ] 多数意見は上告理由に当たらないとした — [1頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-82565.pdf#page=1) で「量刑不当の主張であって」
+- [ ] 反対意見 職権判断を示さないことへの不賛成 — [1頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-82565.pdf#page=1) で「職権判断を示さない多数意見には賛成することができず」
+- [ ] 反対意見 所在場所の情報だけでは足りない — [2頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-82565.pdf#page=2) で「単に情報として示すだけでは不十分」
+- [ ] 反対意見 平成13年決定の射程 — [3頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-82565.pdf#page=3) で「対象とするものではないと解される」
+- [ ] 反対意見 罪刑法定主義 — [3頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-82565.pdf#page=3) で「罪刑法定主義の原則をあまりにも踏み外す」
+- [ ] 寺田裁判官の同調 — [3頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-82565.pdf#page=3) で「寺田逸郎は，裁判官大橋正春の反対意見に同調する」
+
+### 平成26年決定
+
+最三小決平成26年11月25日。事件番号・日付・判例集は[裁判例結果詳細](https://www.courts.go.jp/hanrei/84650/detail2/index.html)で確認する。
+
+- [ ] 米国内のサーバー — [1頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-84650.pdf#page=1) で「同国内に設置されたサーバコンピュータ」
+- [ ] 国内での保管 — [1頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-84650.pdf#page=1) で「バックアップ等のために」
+- [ ] 弁護人の主張（国内犯） — [2頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-84650.pdf#page=2) で「刑法１条１項にいう「日本国内において罪を犯した」者に当たらない」
+- [ ] 「頒布」の定義 — [2頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-84650.pdf#page=2) で「存在するに至らしめることをいう」
+- [ ] 顧客の操作は契機にすぎない — [2頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-84650.pdf#page=2) で「契機となるものにすぎず」
+- [ ] 国内犯は事実関係の下で明らか — [2頁](https://www.courts.go.jp/assets/hanrei/hanrei-pdf-84650.pdf#page=2) で「前記の事実関係の下では」
+
+### 政府見解
+
+- [ ] 大林刑事局長（平成17年）公衆送信としない理由 — [2005-07-12 大林宏 発言番号44](https://kokkai.ndl.go.jp/txt/116205206X02620050712/44) で「送信の段階で犯罪の成立を認めることになります」
+- [ ] 大林刑事局長 頒布の意味 — [2005-07-12 大林宏 発言番号44](https://kokkai.ndl.go.jp/txt/116205206X02620050712/44) で「不特定多数の者の記録媒体にわいせつな電磁的記録を存在するに至らしめることが必要」
+- [ ] 西川刑事局長（平成23年） — [2011-06-09 西川克行 発言番号52](https://kokkai.ndl.go.jp/txt/117715206X01520110609/52) で「判例が分かれておりました」
+
+### 国会での発言（政府以外）
+
+- [ ] 今井参考人（平成23年） — [2011-05-31 今井猛嘉 発言番号4](https://kokkai.ndl.go.jp/txt/117705206X01520110531/4) で「下級審の裁判例でも判断が分かれている」
+- [ ] 今井参考人 挙げた判決 — [2011-05-31 今井猛嘉 発言番号4](https://kokkai.ndl.go.jp/txt/117705206X01520110531/4) で「札幌高裁判決」
+- [ ] 山下参考人（平成17年） — [2005-10-26 山下幸夫 発言番号27](https://kokkai.ndl.go.jp/txt/116305206X00820051026/27) で「サーバーの陳列」
+
+### 外国の制度
+
+- [ ] 「内容」の定義 — [ドイツ刑法11条3項](https://www.gesetze-im-internet.de/stgb/__11.html)（自動の確認なし） で「Datenspeichern」
+- [ ] ポルノ的内容の頒布 — [ドイツ刑法184条](https://www.gesetze-im-internet.de/stgb/__184.html)（自動の確認なし） で「Verbreitung pornographischer Inhalte」
+- [ ] 結果発生地も行為地 — [ドイツ刑法9条1項](https://www.gesetze-im-internet.de/stgb/__9.html)（自動の確認なし） で「Erfolg eingetreten ist」
+- [ ] 散布・放送・公然陳列など — [台湾刑法235条](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=235)（自動の確認なし） で「或以他法供人觀覽、聽聞者」
